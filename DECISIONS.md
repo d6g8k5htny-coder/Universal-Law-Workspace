@@ -1302,3 +1302,32 @@ controls and local 258-test-per-mode observations are retained in the linked
 evidence bundle. None establishes final federation G0–G11 or scientific review.
 
 Record this historical run without rebinding its receipt to a later commit; a new head must run required checks.
+
+
+## 2026-12-17 — Exact-root Main and Math- pin refresh candidate
+
+At the exact Workspace root and tree recorded in `evidence/cbz-pin-observation-20261217.json`, the current declared Main and Math- pins differed from sequentially observed `refs/heads/main` values; the remaining six matched. The candidate updates only those two gitlinks, corresponding `pins.json` entries, and README rows, preserving old observations in note history and adding the per-ref sequential read record. Reads are non-atomic. This records operational pointer drift only; no theorem, scientific status, G7, G0-G11, or CBZ-0 result is promoted. Exact decision JSONL follows.
+
+```json
+{
+  "decision_id": "CBZ-G7-PIN-REFRESH-20261217-01",
+  "recorded_at_utc": "2026-12-17T08:30:56Z",
+  "kind": "source_bound_pin_refresh_candidate",
+  "source": {
+    "workspace_commit": "5dacca06beb56671964fa55cb4d7671d27b28990",
+    "workspace_tree": "98681f16227265a11f1c33d6a0ee50505f5e5328",
+    "branch": "codex/cbz-g7-pin-refresh-20261217"
+  },
+  "conflict": "Committed pins on the exact Workspace root disagree with two sequentially observed child default refs.",
+  "decision": "Refresh only the Main and Math- gitlinks, pins.json entries, and README rows to the observed refs; retain six matching pins and preserve prior note history. Add a source-bound observation and keep the non-atomic limitation explicit.",
+  "evidence": "evidence/cbz-pin-observation-20261217.json",
+  "scope": "Pointer consistency only; no scientific status, theorem, G7, G0-G11, or CBZ-0 claim.",
+  "next": "Run affected tests and strict-current/canonical-input checks on the committed candidate, then open a review PR; require hosted current-head checks and fresh source observations before any integration.",
+  "attribution": {
+    "executor": "OpenAI GPT-6 Codex",
+    "delegated_for": "Dylan Roy",
+    "chat_id": "01a0bbb5-2fcb-77f0-b78b-4d220ddd7ab2",
+    "human_review_claimed": false
+  }
+}
+```

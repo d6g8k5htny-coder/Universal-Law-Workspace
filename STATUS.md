@@ -397,3 +397,19 @@ This fixed-scope verifier checks the named historical artifact and candidate
 source bytes. It does not authenticate future runs, prove mathematical claims or
 certify the federation. The adverse test creates explicitly synthetic copies
 in the new directory; original files are left intact.
+
+
+## Current Main and Math- pin refresh candidate — 17 December 2026
+
+At Workspace base `5dacca06beb56671964fa55cb4d7671d27b28990` / tree
+`98681f16227265a11f1c33d6a0ee50505f5e5328`, sequential reads of the eight
+repository refs declared by this root found two current-tip mismatches: Main
+pin `02973f3975a1c4cc91b7c51d372f65717c9b3c5c` versus observed
+`a94c8af2182dfccc5549ae92b158b405f4c5de4c`, and Math- pin
+`9bdfc54b76173b57912503bfcf901a5f9d43b09c` versus observed
+`51b3d124d11452389286e2f0ed7a6740acea089e`. The six other declared pins
+matched their sequentially observed `main` refs. Exact read times and all refs
+are retained in `evidence/cbz-pin-observation-20261217.json`. Reads were not
+atomic; strict-current checks on this candidate and fresh ref checks before
+integration are required. This pointer-only candidate changes no mathematical
+statement, proof status or scientific acceptance; G7 and CBZ-0 remain open.

@@ -1,0 +1,98 @@
+{
+  "schema": "ulw.pin-observation.v1",
+  "observed_utc_start": "2026-12-17T08:30:52Z",
+  "observed_utc_end": "2026-12-17T08:30:56Z",
+  "workspace": {
+    "repository": "d6g8k5htny-coder/Universal-Law-Workspace",
+    "commit": "5dacca06beb56671964fa55cb4d7671d27b28990",
+    "tree": "98681f16227265a11f1c33d6a0ee50505f5e5328"
+  },
+  "method": "Sequential public GitHub REST reads of refs/heads/main for the eight child repositories declared by this exact Workspace root; not an atomic cross-repository snapshot.",
+  "refs": [
+    {
+      "repository": "d6g8k5htny-coder/main",
+      "ref": "refs/heads/main",
+      "read_started_utc": "2026-12-17T08:30:52Z",
+      "read_finished_utc": "2026-12-17T08:30:52Z",
+      "sha": "a94c8af2182dfccc5549ae92b158b405f4c5de4c",
+      "committer_date": "2026-11-10T20:13:19Z"
+    },
+    {
+      "repository": "d6g8k5htny-coder/Math-",
+      "ref": "refs/heads/main",
+      "read_started_utc": "2026-12-17T08:30:52Z",
+      "read_finished_utc": "2026-12-17T08:30:53Z",
+      "sha": "51b3d124d11452389286e2f0ed7a6740acea089e",
+      "committer_date": "2026-12-10T06:12:44Z"
+    },
+    {
+      "repository": "d6g8k5htny-coder/meta-framework",
+      "ref": "refs/heads/main",
+      "read_started_utc": "2026-12-17T08:30:53Z",
+      "read_finished_utc": "2026-12-17T08:30:53Z",
+      "sha": "0f5894f81a5462c10ee5ec8f8109f466e712e47e",
+      "committer_date": "2026-10-29T17:12:23Z"
+    },
+    {
+      "repository": "d6g8k5htny-coder/query-",
+      "ref": "refs/heads/main",
+      "read_started_utc": "2026-12-17T08:30:53Z",
+      "read_finished_utc": "2026-12-17T08:30:54Z",
+      "sha": "fb4c457b5861dc49696fd0a8e11c7c405056c05f",
+      "committer_date": "2026-10-26T01:58:24Z"
+    },
+    {
+      "repository": "d6g8k5htny-coder/google-drive",
+      "ref": "refs/heads/main",
+      "read_started_utc": "2026-12-17T08:30:54Z",
+      "read_finished_utc": "2026-12-17T08:30:54Z",
+      "sha": "ad08584b3ea9d533af10113e85169f471fa8ec93",
+      "committer_date": "2026-10-06T02:26:27Z"
+    },
+    {
+      "repository": "d6g8k5htny-coder/trial",
+      "ref": "refs/heads/main",
+      "read_started_utc": "2026-12-17T08:30:54Z",
+      "read_finished_utc": "2026-12-17T08:30:55Z",
+      "sha": "3738c859d519d2dbf1e388fe48fe0ae60c9487a3",
+      "committer_date": "2026-10-07T17:05:04Z"
+    },
+    {
+      "repository": "d6g8k5htny-coder/governance-",
+      "ref": "refs/heads/main",
+      "read_started_utc": "2026-12-17T08:30:55Z",
+      "read_finished_utc": "2026-12-17T08:30:56Z",
+      "sha": "1b62ca2f64b3012c2fdbbf7f55ced236c3042891",
+      "committer_date": "2026-10-29T17:19:47Z"
+    },
+    {
+      "repository": "d6g8k5htny-coder/sandbox",
+      "ref": "refs/heads/main",
+      "read_started_utc": "2026-12-17T08:30:56Z",
+      "read_finished_utc": "2026-12-17T08:30:56Z",
+      "sha": "dce04a4174835107126ab4f36c199a2dc320f964",
+      "committer_date": "2026-10-07T17:04:48Z"
+    }
+  ],
+  "comparison": {
+    "changed": {
+      "main": {
+        "old": "02973f3975a1c4cc91b7c51d372f65717c9b3c5c",
+        "new": "a94c8af2182dfccc5549ae92b158b405f4c5de4c"
+      },
+      "Math-": {
+        "old": "9bdfc54b76173b57912503bfcf901a5f9d43b09c",
+        "new": "51b3d124d11452389286e2f0ed7a6740acea089e"
+      }
+    },
+    "unchanged": [
+      "meta-framework",
+      "query-",
+      "google-drive",
+      "trial",
+      "governance-",
+      "sandbox"
+    ]
+  },
+  "scope": "Pointer refresh only. Does not establish theorem status, semantic equivalence, G7 completion, G0-G11, or CBZ-0."
+}

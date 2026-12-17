@@ -74,8 +74,8 @@ where they are and keep their own status records.
 
 | repository | path | default branch | pinned commit | note |
 |---|---|---|---|---|
-| main | `repos/main` | main | [02973f3975a1c4cc91b7c51d372f65717c9b3c5c](https://github.com/d6g8k5htny-coder/main/commit/02973f3975a1c4cc91b7c51d372f65717c9b3c5c) | default tip at generation time |
-| Math- | `repos/Math-` | main | [9bdfc54b76173b57912503bfcf901a5f9d43b09c](https://github.com/d6g8k5htny-coder/Math-/commit/9bdfc54b76173b57912503bfcf901a5f9d43b09c) | default tip at generation time |
+| main | `repos/main` | main | [a94c8af2182dfccc5549ae92b158b405f4c5de4c](https://github.com/d6g8k5htny-coder/main/commit/a94c8af2182dfccc5549ae92b158b405f4c5de4c) | default tip observed 2026-12-17T08:30:52Z--08:30:56Z |
+| Math- | `repos/Math-` | main | [51b3d124d11452389286e2f0ed7a6740acea089e](https://github.com/d6g8k5htny-coder/Math-/commit/51b3d124d11452389286e2f0ed7a6740acea089e) | default tip observed 2026-12-17T08:30:52Z--08:30:56Z |
 | meta-framework | `repos/meta-framework` | main | [0f5894f81a5462c10ee5ec8f8109f466e712e47e](https://github.com/d6g8k5htny-coder/meta-framework/commit/0f5894f81a5462c10ee5ec8f8109f466e712e47e) | default tip at generation time |
 | query- | `repos/query-` | main | [fb4c457b5861dc49696fd0a8e11c7c405056c05f](https://github.com/d6g8k5htny-coder/query-/commit/fb4c457b5861dc49696fd0a8e11c7c405056c05f) | default tip under CBZ directive; prior pin retained in history |
 | google-drive | `repos/google-drive` | main | [ad08584b3ea9d533af10113e85169f471fa8ec93](https://github.com/d6g8k5htny-coder/google-drive/commit/ad08584b3ea9d533af10113e85169f471fa8ec93) (archived) | default tip at generation time |
